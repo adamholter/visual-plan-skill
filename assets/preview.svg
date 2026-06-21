@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Visual Plan Skill preview</title>
+  <desc id="desc">A black and white sketch showing repo inspection, structured planning, and review before code.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 42 L368 38 L372 206 L36 210 Z"/>
+    <path d="M432 38 L774 34 L780 332 L436 338 Z"/>
+    <path d="M826 38 L1162 32 L1168 488 L832 494 Z"/>
+    <path d="M148 250 C236 246, 294 246, 374 240"/>
+    <path d="M150 264 C240 270, 292 270, 370 258"/>
+    <path d="M558 390 C668 390, 748 392, 860 392"/>
+    <path d="M560 404 C674 410, 748 412, 860 406"/>
+    <path d="M354 252 L378 240 L360 222"/>
+    <path d="M844 388 L862 392 L846 406"/>
+  </g>
+  <g font-family="Comic Sans MS, Chalkboard SE, Marker Felt, sans-serif" fill="#111111">
+    <text x="58" y="86" font-size="28" font-weight="700">1. Inspect the repo</text>
+    <text x="58" y="124" font-size="18">Read real files, symbols,</text>
+    <text x="58" y="150" font-size="18">actions, and data shapes.</text>
+    <text x="58" y="184" font-size="18">No invented architecture.</text>
+
+    <text x="458" y="82" font-size="28" font-weight="700">2. Build the plan artifact</text>
+    <text x="458" y="118" font-size="18">Convert the normal plan into blocks:</text>
+    <text x="476" y="170" font-size="18">[diagram]</text>
+    <text x="624" y="170" font-size="18">[wireframe]</text>
+    <text x="476" y="208" font-size="18">[file-tree]</text>
+    <text x="624" y="208" font-size="18">[api-endpoint]</text>
+    <text x="476" y="246" font-size="18">[annotated-code]</text>
+    <text x="624" y="246" font-size="18">[data-model]</text>
+    <text x="476" y="284" font-size="18">[open questions]</text>
+    <text x="624" y="284" font-size="18">[prototype]</text>
+
+    <text x="854" y="82" font-size="28" font-weight="700">3. Review before code</text>
+    <text x="854" y="118" font-size="18">Share the plan for comments</text>
+    <text x="854" y="144" font-size="18">before implementation starts.</text>
+    <text x="860" y="202" font-size="18">Open in Plan</text>
+    <rect x="854" y="220" width="282" height="180" fill="none" stroke="#111111" stroke-width="4"/>
+    <rect x="880" y="246" width="226" height="22" fill="none" stroke="#111111" stroke-width="3"/>
+    <rect x="880" y="284" width="98" height="78" fill="none" stroke="#111111" stroke-width="3"/>
+    <rect x="996" y="284" width="110" height="78" fill="none" stroke="#111111" stroke-width="3"/>
+    <text x="854" y="452" font-size="18">Approve direction, then edit.</text>
+
+    <text x="64" y="322" font-size="26" font-weight="700">Best for:</text>
+    <text x="84" y="360" font-size="18">- multi-file work</text>
+    <text x="84" y="392" font-size="18">- architecture or API changes</text>
+    <text x="84" y="424" font-size="18">- UI work that needs alignment</text>
+    <text x="84" y="456" font-size="18">- risky changes with an approval gate</text>
+
+    <text x="64" y="590" font-size="40" font-weight="700">Visual Plan Skill</text>
+    <text x="64" y="628" font-size="24">Turn planning into a reviewable artifact instead of a chat paragraph.</text>
+  </g>
+</svg>
