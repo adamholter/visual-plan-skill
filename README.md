@@ -1,10 +1,12 @@
 # Visual Plan Skill
 
-Turn ordinary coding plans into interactive review artifacts instead of long chat paragraphs.
+Turn ordinary coding plans into interactive review artifacts with real diagrams, validated blocks, and a hard approval gate before code changes.
 
 ![Visual Plan preview](assets/preview.png)
 
 `visual-plan` is a Codex skill for non-trivial implementation work. It pushes planning into a structured artifact with diagrams, file maps, open questions, annotated code, and optional UI/prototype review instead of leaving the plan buried in chat.
+
+Recent update: the public skill now includes stricter guidance for valid structured blocks, safer Mermaid fallback handling, and explicit checks that rendered plan blocks are actually fixed instead of just hidden behind markdown fallbacks.
 
 ## What it does
 
@@ -29,6 +31,7 @@ It is especially useful for:
 ## Repo contents
 
 - [`SKILL.md`](SKILL.md): the installable skill
+- [`agent-native-skill.json`](agent-native-skill.json): portable Agent-Native metadata
 - [`references/document-quality.md`](references/document-quality.md): document quality bar
 - [`references/canvas.md`](references/canvas.md): canvas and artboard rules
 - [`references/wireframe.md`](references/wireframe.md): HTML wireframe rules

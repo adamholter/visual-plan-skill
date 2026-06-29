@@ -148,6 +148,18 @@ is reachable. Local-files privacy mode (after Tool Guidance) is the exception.
    intake questionnaire. When a source plan already exists,
    pass it as `planText` and preserve the original plan's useful intent while
    producing a standalone plan document, not a revision memo.
+   Do not put hand-authored JSX-style blocks such as `<Checklist ... />` or
+   `<QuestionForm ... />` inside `planText`; if the exact component schema is
+   not known, use plain Markdown tables/lists or structured `content` blocks
+   generated from the live catalog. Do not rely on fenced Mermaid inside
+   `planText` unless the current renderer has been verified to render it as a
+   diagram; otherwise use a native `diagram` block with `data.html` /
+   `data.css`. If the user asked for a visual plan, do not degrade the plan into
+   tables-only prose just to avoid a broken diagram; replace the broken visual
+   with a validated native diagram. Use Markdown tables only as supporting
+   detail after the visual. Before handoff, visually sanity-check that diagrams,
+   checklists, and questions rendered as UI blocks rather than raw source text or
+   unintended answer boxes.
 3. For UI/product plans, compose the top canvas first with the primary
    wireframes and annotated states, then write the document with native blocks
    (see `references/canvas.md` and `references/document-quality.md`). For
@@ -186,6 +198,12 @@ is reachable. Local-files privacy mode (after Tool Guidance) is the exception.
    afterward so the document body was not truncated. When the user wants
    source-control friendly edits, use `patch-visual-plan-source` against the MDX
    files instead of regenerating the plan.
+   If the bug is a rendered block problem, such as a malformed diagram, raw
+   component syntax, or stale canvas/document block still visible in the Plan UI,
+   do not rely on the `markdown` field alone; it may update fallback text while
+   leaving the normalized block model intact. Replace the structured `content`
+   blocks or patch the exact source block, then verify the rendered page or
+   exported/source payload no longer contains the stale strings.
 7. Export with `export-visual-plan` only when the user wants a shareable receipt
    or repo-check-in artifacts.
 
@@ -338,6 +356,17 @@ directory before authoring a plan.
 
 When the user critiques a plan's look or structure, fix the renderer or this
 skill — never hand-edit one stored plan. Turn feedback into better guidance.
+If the critique shows raw component markup, malformed diagram cards, or normal
+content converted into question-answer boxes, replace the affected plan with
+plain Markdown or validated structured blocks first, then update this skill so
+the authoring mistake is not repeated.
+For existing published plans, confirm the bad rendered block is actually gone
+from the normalized plan, not merely hidden by a new markdown fallback. Search
+for the exact visible failure text from the screenshot, such as `````mermaid``,
+`flowchart LR`, `<Checklist`, `<QuestionForm`, or the diagram node labels, and
+do not report fixed while any of those remain in the rendered/source payload.
+If removing a broken diagram, replace it with a working native diagram in the
+same pass unless the user explicitly says a text-only plan is acceptable.
 
 ## Local-Files Privacy Mode
 
